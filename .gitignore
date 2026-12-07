@@ -1,0 +1,22 @@
+# Credentials and environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+token.json
+
+# Local office files and exports: add only after review
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.csv
+*.zip
+
+# System files
+Thumbs.db
+.DS_Store
+
